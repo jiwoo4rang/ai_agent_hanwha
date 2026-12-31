@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# .gitignore (맨 아래에 추가)
+
+# API 키
+.env
+
+# 실행하면서 생기는 파일
+data/*.log
+data/conversations/
+evals/results/
+
+data/vectordb/
+data/practice_*/
+data/hr.db
